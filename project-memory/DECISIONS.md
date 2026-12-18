@@ -1,0 +1,2 @@
+Use the existing PyCharm root. Keep a database per run, fixed JSON slots and deterministic replay. Use standard sqlite3 and a star adjacency map for the fixed six-node scenario. Balance and VLAN assignments are provisional.
+Port Meridian uses browser-native Canvas and JavaScript for input and animation. Python retains authority over campaign and field actions. Node is only needed for the optional navigation test. Static glTF models are independent of the lightweight browser art.

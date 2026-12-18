@@ -1,0 +1,16 @@
+.idea/
+.venv/
+__pycache__/
+*.pyc
+.*_cache/
+.env
+saves/*
+logs/*
+builds/*
+!**/.gitkeep
+game-client/**/Binaries/
+game-client/**/Intermediate/
+game-client/Saved/
+game-client/DerivedDataCache/
+*.sln
+.vs/

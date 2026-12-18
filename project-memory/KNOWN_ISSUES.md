@@ -1,0 +1,1 @@
+Python 3.12 unavailable. Package index unreachable. Local wheels supplied the playable subset. NetworkX, pydantic-settings, aiosqlite, Uvicorn standard extras, pytest-asyncio, pytest-cov and mypy remain unverified or missing. No graphics benchmark on i5-10210U and Intel UHD. Single local writer intended. Autosave failure requires recovery from SQLite.

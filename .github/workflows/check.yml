@@ -1,0 +1,14 @@
+name: Sprint checks
+on: [push, pull_request]
+jobs:
+  simulation:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+      - run: ruff check simulation tests
+      - run: ruff format --check simulation tests
