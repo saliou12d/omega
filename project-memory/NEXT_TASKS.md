@@ -1,1 +1,1 @@
-Review HQ-05 balance. S006 targets versioned FastAPI commands and WebSocket events. Verify Python 3.12 dependencies and create a Git checkpoint when permissions allow.
+Follow the revised sequence at the top of ROADMAP.md. S006 starts on the RTX 3050 PC with hardware and Python 3.12 verification, then versioned FastAPI commands and WebSocket events. Record actual measurements before selecting graphics targets. S007 starts the Unreal C++ project.

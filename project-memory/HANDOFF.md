@@ -1,4 +1,4 @@
-Read documentation/00-master-blueprint.md for campaign scope and development workflow, documentation/TARGET_ARCHITECTURE.md for runtime ownership and ROADMAP.md for the 15-sprint schedule. The NPC table is complete. The current incident closure does not represent completion of M01–M08.
+Read ROADMAP.md first for the revised RTX 3050 sequence and Alpha 3D 0.1 acceptance checklist. The schedule at its end is historical. See documentation/00-master-blueprint.md for campaign scope and documentation/TARGET_ARCHITECTURE.md for runtime ownership. The current incident closure does not represent completion of M01–M08.
 
 47 tests passed locally including the Node navigation harness, joint review replay and city HTTP playthrough. Run python -m simulation.preview --drill for a new practice run. Field progress stays with the SQLite run and is excluded from cyber JSON checkpoints. Full browser appearance and Unreal asset import remain unverified.
 
